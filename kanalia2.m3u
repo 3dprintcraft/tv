@@ -1,0 +1,277 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Rally TV (WRC)" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch1" tvg-country="GR" group-title="Μηχανοκίνητα",Rally TV (WRC)
+https://di4fb7mbsq3nf.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-name="Red Bull TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch2" tvg-country="GR" group-title="Μηχανοκίνητα",Red Bull TV
+https://d1hlbgn3fph0cz.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-name="Red Bull TV (εφεδρικό)" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch3" tvg-country="GR" group-title="Μηχανοκίνητα",Red Bull TV (εφεδρικό)
+https://e7c8f7d5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVi0xX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-name="Red Bull TV (εφεδρικό 2)" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch4" tvg-country="GR" group-title="Μηχανοκίνητα",Red Bull TV (εφεδρικό 2)
+https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-name="MotoGP Channel" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch5" tvg-country="GR" group-title="Μηχανοκίνητα",MotoGP Channel
+https://d1kqz1q7knpsue.cloudfront.net/MotoGP.m3u8
+#EXTINF:-1 tvg-name="BBC Top Gear Germany" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch6" tvg-country="GR" group-title="Μηχανοκίνητα",BBC Top Gear Germany
+https://amg00793-amg00793c44-rakuten-de-5538.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Top Gear (US)" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch7" tvg-country="GR" group-title="Μηχανοκίνητα",Top Gear (US)
+https://d1daq1khzqxpku.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-name="Hagerty" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch8" tvg-country="GR" group-title="Μηχανοκίνητα",Hagerty
+https://dqw6u0upa8l21.cloudfront.net/Hagerty.m3u8
+#EXTINF:-1 tvg-name="RACER International" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch9" tvg-country="GR" group-title="Μηχανοκίνητα",RACER International
+https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-name="Racer Select" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch10" tvg-country="GR" group-title="Μηχανοκίνητα",Racer Select
+https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Wheels & Steel" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch11" tvg-country="GR" group-title="Μηχανοκίνητα",Wheels & Steel
+https://amg01775-amg01775c2-amgplt0002.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01775-amg01775c2-amgplt0002/playlist.m3u8
+#EXTINF:-1 tvg-name="PowerNation" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch12" tvg-country="GR" group-title="Μηχανοκίνητα",PowerNation
+https://d1g3ue0w0jg45k.cloudfront.net/POWERNATION.m3u8
+#EXTINF:-1 tvg-name="NHRA TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch13" tvg-country="GR" group-title="Μηχανοκίνητα",NHRA TV
+https://d265y4sk8257lt.cloudfront.net/nh.m3u8
+#EXTINF:-1 tvg-name="FloRacing 24/7" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch14" tvg-country="GR" group-title="Μηχανοκίνητα",FloRacing 24/7
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Monster Jam" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch15" tvg-country="GR" group-title="Μηχανοκίνητα",Monster Jam
+https://4b9627c7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X01vbnN0ZXJKYW1fSExT/playlist.m3u8
+#EXTINF:-1 tvg-name="Ice Road Truckers" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch16" tvg-country="GR" group-title="Μηχανοκίνητα",Ice Road Truckers
+https://6ffa57ba.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX0ljZVJvYWRUcnVja2Vyc19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-name="INWILD" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch17" tvg-country="GR" group-title="Φύση-Άγρια ζωή",INWILD
+https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-name="Wild Planet" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch18" tvg-country="GR" group-title="Φύση-Άγρια ζωή",Wild Planet
+https://d1h8whhtg5u7om.cloudfront.net/WildPlanet_GB.m3u8
+#EXTINF:-1 tvg-name="NatureTime" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch19" tvg-country="GR" group-title="Φύση-Άγρια ζωή",NatureTime
+https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Earth Touch" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch20" tvg-country="GR" group-title="Φύση-Άγρια ζωή",Earth Touch
+https://amg01823-earthtouch-amg01823c1-samsung-gb-862.playouts.now.amagi.tv/playlist/amg01823-earthtouch-earthtouch-samsunggb/playlist.m3u8
+#EXTINF:-1 tvg-name="Evolution Earth" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch21" tvg-country="GR" group-title="Φύση-Άγρια ζωή",Evolution Earth
+https://amg00276-amg00276c15-samsung-gb-3790.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Love the Planet" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch22" tvg-country="GR" group-title="Φύση-Άγρια ζωή",Love the Planet
+https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-name="WaterBear" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch23" tvg-country="GR" group-title="Φύση-Άγρια ζωή",WaterBear
+https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg01415-waterbearnetwor-waterbear-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-name="Love Pets" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch24" tvg-country="GR" group-title="Φύση-Άγρια ζωή",Love Pets
+https://amg01576-blueskyeenterta-lovepetsemea-samsunguk-32fso.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-name="Adventure Earth" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch25" tvg-country="GR" group-title="Φύση-Άγρια ζωή",Adventure Earth
+https://autentic-adventure-earth-1-gb.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Real Wild" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch26" tvg-country="GR" group-title="Φύση-Άγρια ζωή",Real Wild
+https://lds-realwild-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Wicked Tuna (Nat Geo)" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch27" tvg-country="GR" group-title="Φύση-Άγρια ζωή",Wicked Tuna (Nat Geo)
+https://amg00353-lionsgatestudio-wickedtuna-samsunguk-ajti1.amagi.tv/playlist/amg00353-lionsgatestudio-wickedtuna-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-name="WildEarth" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch28" tvg-country="GR" group-title="Φύση-Άγρια ζωή",WildEarth
+https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
+#EXTINF:-1 tvg-name="Love Nature 4K" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch29" tvg-country="GR" group-title="Φύση-Άγρια ζωή",Love Nature 4K
+https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
+#EXTINF:-1 tvg-name="PBS Nature" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch30" tvg-country="GR" group-title="Φύση-Άγρια ζωή",PBS Nature
+https://d3mr43kyql7wgk.cloudfront.net/PBS_Nature.m3u8
+#EXTINF:-1 tvg-name="Brave Wilderness" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch31" tvg-country="GR" group-title="Φύση-Άγρια ζωή",Brave Wilderness
+https://d95zc3i1pxhs7.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-name="Mayday - Αεροπορικές έρευνες" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch32" tvg-country="GR" group-title="Επιστήμη-Τεχνολογία",Mayday - Αεροπορικές έρευνες
+https://d1vx4007e1im6x.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-name="Mythbusters" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch33" tvg-country="GR" group-title="Επιστήμη-Τεχνολογία",Mythbusters
+https://d1cgf0ptrv4t22.cloudfront.net/Mythbusters_GB.m3u8
+#EXTINF:-1 tvg-name="Modern Marvels" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch34" tvg-country="GR" group-title="Επιστήμη-Τεχνολογία",Modern Marvels
+https://e5fd8762.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9Nb2Rlcm5NYXJ2ZWxzX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-name="Space Live" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch35" tvg-country="GR" group-title="Επιστήμη-Τεχνολογία",Space Live
+https://d111bsx9oooqoh.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-name="Curiosity Now" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch36" tvg-country="GR" group-title="Επιστήμη-Τεχνολογία",Curiosity Now
+https://amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Get.Factual" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch37" tvg-country="GR" group-title="Επιστήμη-Τεχνολογία",Get.Factual
+https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
+#EXTINF:-1 tvg-name="Robot Wars by Mech+" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch38" tvg-country="GR" group-title="Επιστήμη-Τεχνολογία",Robot Wars by Mech+
+https://mechtvltd-mechplus-1-gb.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Cosmic Frontiers" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch39" tvg-country="GR" group-title="Επιστήμη-Τεχνολογία",Cosmic Frontiers
+https://amg00376-magellan-amg00376c14-rakuten-uk-1694.playouts.now.amagi.tv/playlist/amg00376-magellantv-spacesciencenowcauk-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-name="Documentary+" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch40" tvg-country="GR" group-title="Επιστήμη-Τεχνολογία",Documentary+
+https://d1kx9y4yhe8h6h.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-name="History Hit" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch41" tvg-country="GR" group-title="Ιστορία-Ταξίδια",History Hit
+https://timeline-samsung-uk.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="History Hunters" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch42" tvg-country="GR" group-title="Ιστορία-Ταξίδια",History Hunters
+https://amg00841-amg00841c9-samsung-gb-3032.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhunterssamsung-samsunggb/playlist.m3u8
+#EXTINF:-1 tvg-name="World War TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch43" tvg-country="GR" group-title="Ιστορία-Ταξίδια",World War TV
+https://amg00841-aenetworksukane-worldwartv-samsunguk-fiod1.amagi.tv/playlist/amg00841-aenetworksukane-worldwartv-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-name="Autentic History" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch44" tvg-country="GR" group-title="Ιστορία-Ταξίδια",Autentic History
+https://autentic-autentichistory-1-gb.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Autentic Travel" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch45" tvg-country="GR" group-title="Ιστορία-Ταξίδια",Autentic Travel
+https://autentic-autentictravel-1-gb.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="INTRAVEL" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch46" tvg-country="GR" group-title="Ιστορία-Ταξίδια",INTRAVEL
+https://amg00861-terncloud-amg00861c10-samsung-gb-2298.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-intravelsamsunguk-samsunggb/playlist.m3u8
+#EXTINF:-1 tvg-name="History & Warfare Now" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch47" tvg-country="GR" group-title="Ιστορία-Ταξίδια",History & Warfare Now
+https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8
+#EXTINF:-1 tvg-name="ΕΡΤ1" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch48" tvg-country="GR" group-title="Πανελλαδικά",ΕΡΤ1
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT1/default/index.m3u8
+#EXTINF:-1 tvg-name="ΕΡΤ2 ΣΠΟΡ" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch49" tvg-country="GR" group-title="Πανελλαδικά",ΕΡΤ2 ΣΠΟΡ
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT2/default/index.m3u8
+#EXTINF:-1 tvg-name="ΕΡΤ3" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch50" tvg-country="GR" group-title="Πανελλαδικά",ΕΡΤ3
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/default/index.m3u8
+#EXTINF:-1 tvg-name="ΕΡΤ NEWS" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch51" tvg-country="GR" group-title="Πανελλαδικά",ΕΡΤ NEWS
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
+#EXTINF:-1 tvg-name="Mega" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch52" tvg-country="GR" group-title="Πανελλαδικά",Mega
+https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S65837586/neDzj4HuSpPr/playlist.m3u8
+#EXTINF:-1 tvg-name="ANT1" tvg-logo="https://i.imgur.com/xDdVa9U.png" tvg-id="ch53" tvg-country="GR" group-title="Πανελλαδικά",ANT1
+https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8
+#EXTINF:-1 tvg-name="ALPHA" tvg-logo="https://i.imgur.com/bAVGX0l.png" tvg-id="ch54" tvg-country="GR" group-title="Πανελλαδικά",ALPHA
+https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
+#EXTINF:-1 tvg-name="STAR" tvg-logo="https://i.imgur.com/Hp0stVQ.png" tvg-id="ch55" tvg-country="GR" group-title="Πανελλαδικά",STAR
+https://livestar.siliconweb.com/media/star4/star4.m3u8
+#EXTINF:-1 tvg-name="ΣΚΑΪ" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch56" tvg-country="GR" group-title="Πανελλαδικά",ΣΚΑΪ
+https://skai-live-gr.siliconweb.com/media/cambria4/index.m3u8
+#EXTINF:-1 tvg-name="OPEN" tvg-logo="https://i.imgur.com/HzBmvPT.png" tvg-id="ch57" tvg-country="GR" group-title="Πανελλαδικά",OPEN
+https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
+#EXTINF:-1 tvg-name="MAK TV" tvg-logo="https://i.imgur.com/90iDHbQ.png" tvg-id="ch58" tvg-country="GR" group-title="Πανελλαδικά",MAK TV
+https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
+#EXTINF:-1 tvg-name="ΒΟΥΛΗ" tvg-logo="https://i.imgur.com/1vqW7lc.png" tvg-id="ch59" tvg-country="GR" group-title="Πανελλαδικά",ΒΟΥΛΗ
+https://diavlos-cache.cnt.grnet.gr/parltv/webtv-1b.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="MEGA NEWS" tvg-logo="https://i.imgur.com/Z3k7iA0.png" tvg-id="ch60" tvg-country="GR" group-title="Ενημέρωση",MEGA NEWS
+https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8
+#EXTINF:-1 tvg-name="ΕΡΤ COSMOS" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch61" tvg-country="GR" group-title="Ενημέρωση",ΕΡΤ COSMOS
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
+#EXTINF:-1 tvg-name="ΕΡΤ SPORTS 1" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch62" tvg-country="GR" group-title="Ενημέρωση",ΕΡΤ SPORTS 1
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports1/default/index.m3u8
+#EXTINF:-1 tvg-name="ΕΡΤ SPORTS 2" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch63" tvg-country="GR" group-title="Ενημέρωση",ΕΡΤ SPORTS 2
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports2/default/index.m3u8
+#EXTINF:-1 tvg-name="ΕΡΤ SPORTS 3" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch64" tvg-country="GR" group-title="Ενημέρωση",ΕΡΤ SPORTS 3
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports3/default/index.m3u8
+#EXTINF:-1 tvg-name="ΕΡΤ SPORTS 4" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch65" tvg-country="GR" group-title="Ενημέρωση",ΕΡΤ SPORTS 4
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports4/default/index.m3u8
+#EXTINF:-1 tvg-name="ΕΡΤ KIDS" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch66" tvg-country="GR" group-title="Ενημέρωση",ΕΡΤ KIDS
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.m3u8
+#EXTINF:-1 tvg-name="EURONEWS GREEK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Euronews_2016_logo.svg/500px-Euronews_2016_logo.svg.png" tvg-id="ch67" tvg-country="GR" group-title="Ενημέρωση",EURONEWS GREEK
+https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
+#EXTINF:-1 tvg-name="STAR INTERNATIONAL" tvg-logo="https://i.imgur.com/Hp0stVQ.png" tvg-id="ch68" tvg-country="GR" group-title="Ενημέρωση",STAR INTERNATIONAL
+https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8
+#EXTINF:-1 tvg-name="ACTION 24" tvg-logo="https://i.imgur.com/Zi1YohT.png" tvg-id="ch69" tvg-country="GR" group-title="Αττική",ACTION 24
+https://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
+#EXTINF:-1 tvg-name="ONE CHANNEL" tvg-logo="https://i.imgur.com/GwKaHbM.png" tvg-id="ch70" tvg-country="GR" group-title="Αττική",ONE CHANNEL
+https://onechannel.siliconweb.com/one/stream/chunks_dvr.m3u8
+#EXTINF:-1 tvg-name="KONTRA" tvg-logo="https://i.imgur.com/ROZ9VfV.png" tvg-id="ch71" tvg-country="GR" group-title="Αττική",KONTRA
+https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8
+#EXTINF:-1 tvg-name="BLUE SKY" tvg-logo="https://i.imgur.com/rzuQslM.png" tvg-id="ch72" tvg-country="GR" group-title="Αττική",BLUE SKY
+https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8
+#EXTINF:-1 tvg-name="ALERT" tvg-logo="https://i.imgur.com/xqa87lG.png" tvg-id="ch73" tvg-country="GR" group-title="Αττική",ALERT
+https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8
+#EXTINF:-1 tvg-name="HIGH TV" tvg-logo="https://i.imgur.com/wHzCGry.png" tvg-id="ch74" tvg-country="GR" group-title="Αττική",HIGH TV
+https://live.streams.ovh/hightv/hightv/playlist.m3u8
+#EXTINF:-1 tvg-name="NAFTEMPORIKI TV" tvg-logo="https://i.imgur.com/9OFdMud.png" tvg-id="ch75" tvg-country="GR" group-title="Αττική",NAFTEMPORIKI TV
+https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8
+#EXTINF:-1 tvg-name="TV100" tvg-logo="https://i.imgur.com/9rtf8OR.png" tvg-id="ch76" tvg-country="GR" group-title="Μακεδονία-Θράκη",TV100
+https://gwebstream.net/hls/master.m3u8
+#EXTINF:-1 tvg-name="ΒΕΡΓΙΝΑ TV" tvg-logo="https://i.imgur.com/cpF6wvR.png" tvg-id="ch77" tvg-country="GR" group-title="Μακεδονία-Θράκη",ΒΕΡΓΙΝΑ TV
+https://verginanews.gr:8443/hls_live/stream1.m3u8
+#EXTINF:-1 tvg-name="DION TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch78" tvg-country="GR" group-title="Μακεδονία-Θράκη",DION TV
+https://rtmp.win:3650/live/diontvlive.m3u8
+#EXTINF:-1 tvg-name="EURO TV" tvg-logo="https://i.imgur.com/mHCk05E.png" tvg-id="ch79" tvg-country="GR" group-title="Μακεδονία-Θράκη",EURO TV
+https://live20.bozztv.com/akamaissh101/ssh101/eurotvlive/playlist.m3u8
+#EXTINF:-1 tvg-name="GNOMI TV" tvg-logo="https://i.imgur.com/mHCk05E.png" tvg-id="ch80" tvg-country="GR" group-title="Μακεδονία-Θράκη",GNOMI TV
+https://live.streams.ovh:8081/gnomitv/index.m3u8
+#EXTINF:-1 tvg-name="4E" tvg-logo="https://i.imgur.com/Ed085oJ.png" tvg-id="ch81" tvg-country="GR" group-title="Μακεδονία-Θράκη",4E
+http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="EGNATIA TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch82" tvg-country="GR" group-title="Μακεδονία-Θράκη",EGNATIA TV
+https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8
+#EXTINF:-1 tvg-name="PELLA TV" tvg-logo="https://i.imgur.com/pwUkkGL.jpeg" tvg-id="ch83" tvg-country="GR" group-title="Μακεδονία-Θράκη",PELLA TV
+https://video.streams.ovh:1936/pellatv/pellatv/playlist.m3u8
+#EXTINF:-1 tvg-name="TOP CHANNEL" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch84" tvg-country="GR" group-title="Μακεδονία-Θράκη",TOP CHANNEL
+https://fr.crystalweb.net:1936/topchannel/topchannel/playlist.m3u8
+#EXTINF:-1 tvg-name="ENA CHANNEL" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch85" tvg-country="GR" group-title="Μακεδονία-Θράκη",ENA CHANNEL
+https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8
+#EXTINF:-1 tvg-name="EPILOGES TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch86" tvg-country="GR" group-title="Μακεδονία-Θράκη",EPILOGES TV
+https://gra1.crystalweb.net:1936/epilogestv/epilogestv/playlist.m3u8
+#EXTINF:-1 tvg-name="ΔΕΛΤΑ ΕΒΡΟΥ" tvg-logo="https://i.imgur.com/PDfSkRF.png" tvg-id="ch87" tvg-country="GR" group-title="Μακεδονία-Θράκη",ΔΕΛΤΑ ΕΒΡΟΥ
+http://81.171.10.42:1935/liveD/DStream.sdp/chunklist_w819085920.m3u8
+#EXTINF:-1 tvg-name="THRAKI NET" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch88" tvg-country="GR" group-title="Μακεδονία-Θράκη",THRAKI NET
+https://cdn.onestreaming.com/thrakinettv/thrakinettv/playlist.m3u8
+#EXTINF:-1 tvg-name="ALFA TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch89" tvg-country="GR" group-title="Μακεδονία-Θράκη",ALFA TV
+https://av.hellasnet.tv/rst/alf/index.m3u8
+#EXTINF:-1 tvg-name="CENTER TV" tvg-logo="https://i.imgur.com/52JW71Q.png" tvg-id="ch90" tvg-country="GR" group-title="Μακεδονία-Θράκη",CENTER TV
+https://eu1.streams.gr:8081/centertv/index.m3u8
+#EXTINF:-1 tvg-name="STAR ΒΟΡΕΙΑΣ ΕΛΛΑΔΑΣ" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch91" tvg-country="GR" group-title="Μακεδονία-Θράκη",STAR ΒΟΡΕΙΑΣ ΕΛΛΑΔΑΣ
+https://gra1.crystalweb.net:1936/star/star/playlist.m3u8
+#EXTINF:-1 tvg-name="ASTRA TV" tvg-logo="https://i.imgur.com/oYRPfZm.png" tvg-id="ch92" tvg-country="GR" group-title="Θεσσαλία-Στερεά",ASTRA TV
+https://server.gointernet.gr/live/livestream.m3u8
+#EXTINF:-1 tvg-name="TRT" tvg-logo="https://i.imgur.com/g0jPOcC.png" tvg-id="ch93" tvg-country="GR" group-title="Θεσσαλία-Στερεά",TRT
+https://av.hellasnet.tv/rst/trt/index.m3u8
+#EXTINF:-1 tvg-name="FORMEDIA TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch94" tvg-country="GR" group-title="Θεσσαλία-Στερεά",FORMEDIA TV
+https://ant.32bit.gr:5443/live/streams/for123456.m3u8
+#EXTINF:-1 tvg-name="STAR ΚΕΝΤΡΙΚΗΣ ΕΛΛΑΔΑΣ" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch95" tvg-country="GR" group-title="Θεσσαλία-Στερεά",STAR ΚΕΝΤΡΙΚΗΣ ΕΛΛΑΔΑΣ
+http://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8
+#EXTINF:-1 tvg-name="EPSILON TV" tvg-logo="https://i.imgur.com/vUQSDvZ.png" tvg-id="ch96" tvg-country="GR" group-title="Θεσσαλία-Στερεά",EPSILON TV
+https://neon.streams.gr:8081/epsilontv/index.m3u8
+#EXTINF:-1 tvg-name="BEST TV" tvg-logo="https://i.imgur.com/VA13E3w.png" tvg-id="ch97" tvg-country="GR" group-title="Πελοπ.-Δυτ. Ελλάδα",BEST TV
+https://besttv.siliconweb.com/bestTV/live_abr/playlist.m3u8
+#EXTINF:-1 tvg-name="IONIAN CHANNEL" tvg-logo="https://i.imgur.com/ADVYeQd.png" tvg-id="ch98" tvg-country="GR" group-title="Πελοπ.-Δυτ. Ελλάδα",IONIAN CHANNEL
+https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8
+#EXTINF:-1 tvg-name="LEPANTO" tvg-logo="https://i.imgur.com/h6Tqe0k.png" tvg-id="ch99" tvg-country="GR" group-title="Πελοπ.-Δυτ. Ελλάδα",LEPANTO
+https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
+#EXTINF:-1 tvg-name="ΗΛΕΚΤΡΑ TV" tvg-logo="https://i.imgur.com/LbogUPS.png" tvg-id="ch100" tvg-country="GR" group-title="Πελοπ.-Δυτ. Ελλάδα",ΗΛΕΚΤΡΑ TV
+https://live20.bozztv.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8
+#EXTINF:-1 tvg-name="ΛΥΧΝΟΣ" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch101" tvg-country="GR" group-title="Πελοπ.-Δυτ. Ελλάδα",ΛΥΧΝΟΣ
+https://thor.mental-media.gr:19360/imp/imp.m3u8
+#EXTINF:-1 tvg-name="ΜΕΣΟΓΕΙΟΣ TV" tvg-logo="https://i.imgur.com/tr0Lf9K.png" tvg-id="ch102" tvg-country="GR" group-title="Πελοπ.-Δυτ. Ελλάδα",ΜΕΣΟΓΕΙΟΣ TV
+https://rtmp.win:3793/live/mesogeiostvlive.m3u8
+#EXTINF:-1 tvg-name="ORT TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch103" tvg-country="GR" group-title="Πελοπ.-Δυτ. Ελλάδα",ORT TV
+https://fr.crystalweb.net:1936/ort/ort/playlist.m3u8
+#EXTINF:-1 tvg-name="ΑΧΕΛΩΟΣ TV" tvg-logo="https://i.imgur.com/5SVMxcu.png" tvg-id="ch104" tvg-country="GR" group-title="Πελοπ.-Δυτ. Ελλάδα",ΑΧΕΛΩΟΣ TV
+https://acheloostv.streamings.gr/live/stream/index.m3u8
+#EXTINF:-1 tvg-name="ΒΗΜΑ TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch105" tvg-country="GR" group-title="Πελοπ.-Δυτ. Ελλάδα",ΒΗΜΑ TV
+https://fr.crystalweb.net:1936/vima/vima/playlist.m3u8
+#EXTINF:-1 tvg-name="EPIRUS TV1" tvg-logo="https://i.imgur.com/QB3aSl1.png" tvg-id="ch106" tvg-country="GR" group-title="Ήπειρος-Ιόνιο",EPIRUS TV1
+https://rtmp.win:3929/live/epiruslive.m3u8
+#EXTINF:-1 tvg-name="CORFU CHANNEL" tvg-logo="https://i.imgur.com/dCMqo8w.jpeg" tvg-id="ch107" tvg-country="GR" group-title="Ήπειρος-Ιόνιο",CORFU CHANNEL
+https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8
+#EXTINF:-1 tvg-name="ART TV" tvg-logo="https://i.imgur.com/LyCqQvx.png" tvg-id="ch108" tvg-country="GR" group-title="Ήπειρος-Ιόνιο",ART TV
+https://rtmp.win:3696/live/arttvgrlive.m3u8
+#EXTINF:-1 tvg-name="START TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch109" tvg-country="GR" group-title="Ήπειρος-Ιόνιο",START TV
+https://live.cast-control.eu/StartMedia/StartMedia/playlist.m3u8
+#EXTINF:-1 tvg-name="ΚΡΗΤΗ TV" tvg-logo="https://i.imgur.com/eLhYMmc.png" tvg-id="ch110" tvg-country="GR" group-title="Κρήτη",ΚΡΗΤΗ TV
+https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-name="ΚΡΗΤΗ 1" tvg-logo="https://i.imgur.com/C1ucQeC.png" tvg-id="ch111" tvg-country="GR" group-title="Κρήτη",ΚΡΗΤΗ 1
+https://livetv.streams.ovh:8081/kriti/index.m3u8
+#EXTINF:-1 tvg-name="CRETA TV" tvg-logo="https://i.imgur.com/x0qK8IE.png" tvg-id="ch112" tvg-country="GR" group-title="Κρήτη",CRETA TV
+http://live.streams.ovh:1935/tvcreta/tvcreta/playlist.m3u8
+#EXTINF:-1 tvg-name="ΝΕΑ TV" tvg-logo="https://i.imgur.com/nvNW8G7.png" tvg-id="ch113" tvg-country="GR" group-title="Κρήτη",ΝΕΑ TV
+https://live.neatv.gr:8888/hls/neatv_high/index.m3u8
+#EXTINF:-1 tvg-name="SYROS TV1" tvg-logo="https://i.imgur.com/duXHyvN.png" tvg-id="ch114" tvg-country="GR" group-title="Νησιά Αιγαίου",SYROS TV1
+https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8
+#EXTINF:-1 tvg-name="ΣΑΜΙΑΚΗ TV" tvg-logo="https://i.imgur.com/aV5QoNG.png" tvg-id="ch115" tvg-country="GR" group-title="Νησιά Αιγαίου",ΣΑΜΙΑΚΗ TV
+http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8
+#EXTINF:-1 tvg-name="ΑΙΓΑΙΟ TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch116" tvg-country="GR" group-title="Νησιά Αιγαίου",ΑΙΓΑΙΟ TV
+https://fr.crystalweb.net:1936/aigaiotv/aigaiotv/playlist.m3u8
+#EXTINF:-1 tvg-name="KOS TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch117" tvg-country="GR" group-title="Νησιά Αιγαίου",KOS TV
+https://eu1.streams.gr:8081/kostv/index.m3u8
+#EXTINF:-1 tvg-name="KOSMOS TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch118" tvg-country="GR" group-title="Νησιά Αιγαίου",KOSMOS TV
+https://gra1.crystalweb.net:1936/tvkosmos/tvkosmos/playlist.m3u8
+#EXTINF:-1 tvg-name="AEOLOS TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch119" tvg-country="GR" group-title="Νησιά Αιγαίου",AEOLOS TV
+https://cdn.istoikona.com/aeolostv/live/playlist.m3u8
+#EXTINF:-1 tvg-name="PANIK TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch120" tvg-country="GR" group-title="Μουσική",PANIK TV
+https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
+#EXTINF:-1 tvg-name="KISS TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch121" tvg-country="GR" group-title="Μουσική",KISS TV
+https://livestream.siliconweb.com/live/kissfm/index.m3u8
+#EXTINF:-1 tvg-name="NRG TV" tvg-logo="https://i.imgur.com/g1pCRRG.png" tvg-id="ch122" tvg-country="GR" group-title="Μουσική",NRG TV
+http://tv.nrg91.gr:1935/onweb/live/master.m3u8
+#EXTINF:-1 tvg-name="BARAZA GREEK HITS" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch123" tvg-country="GR" group-title="Μουσική",BARAZA GREEK HITS
+https://eco.streams.ovh:8081/barazatv/index.m3u8
+#EXTINF:-1 tvg-name="BARAZA LAIKA" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch124" tvg-country="GR" group-title="Μουσική",BARAZA LAIKA
+https://gra1.crystalweb.net:1936/barazatv/barazatv/playlist.m3u8
+#EXTINF:-1 tvg-name="BARAZA RELAX" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch125" tvg-country="GR" group-title="Μουσική",BARAZA RELAX
+https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8
+#EXTINF:-1 tvg-name="REAL MUSIC TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch126" tvg-country="GR" group-title="Μουσική",REAL MUSIC TV
+https://webtv.topwebhost.gr:3302/stream/play.m3u8
+#EXTINF:-1 tvg-name="AVANTI TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch127" tvg-country="GR" group-title="Μουσική",AVANTI TV
+https://avantitv.siliconweb.com/dmg/avantitv/playlist.m3u8
+#EXTINF:-1 tvg-name="ONAR TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch128" tvg-country="GR" group-title="Μουσική",ONAR TV
+https://live20.bozztv.com/akamaissh101/ssh101/onarradiotv/playlist.m3u8
+#EXTINF:-1 tvg-name="PLAY TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch129" tvg-country="GR" group-title="Μουσική",PLAY TV
+http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8
+#EXTINF:-1 tvg-name="ΤΗΛΕΜΟΥΣΙΚΗ" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch130" tvg-country="GR" group-title="Μουσική",ΤΗΛΕΜΟΥΣΙΚΗ
+https://live20.bozztv.com/akamaissh101/ssh101/tilemousiki/playlist.m3u8
+#EXTINF:-1 tvg-name="RED MUSIC" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch131" tvg-country="GR" group-title="Μουσική",RED MUSIC
+https://fr.crystalweb.net:1936/redmusic/redmusic/playlist.m3u8
+#EXTINF:-1 tvg-name="MAGIC TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch132" tvg-country="GR" group-title="Μουσική",MAGIC TV
+https://itv.streams.ovh:8081/demoflu/index.m3u8
+#EXTINF:-1 tvg-name="ΡΙΚ SAT" tvg-logo="https://i.imgur.com/9edlXHP.png" tvg-id="ch133" tvg-country="GR" group-title="Κύπρος",ΡΙΚ SAT
+https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
+#EXTINF:-1 tvg-name="ΡΙΚ 1" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch134" tvg-country="GR" group-title="Κύπρος",ΡΙΚ 1
+https://l6.cloudskep.com/rikct/rik1/playlist.m3u8
+#EXTINF:-1 tvg-name="ΡΙΚ 2" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch135" tvg-country="GR" group-title="Κύπρος",ΡΙΚ 2
+http://l6.cloudskep.com/rikct/rik2/playlist.m3u8
+#EXTINF:-1 tvg-name="SIGMA" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch136" tvg-country="GR" group-title="Κύπρος",SIGMA
+https://ottstream4.primetel.com.cy/streaming-web/SigmaLive/playlist.m3u8
+#EXTINF:-1 tvg-name="ANT1 ΚΥΠΡΟΥ" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch137" tvg-country="GR" group-title="Κύπρος",ANT1 ΚΥΠΡΟΥ
+https://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8
+#EXTINF:-1 tvg-name="OMEGA ΚΥΠΡΟΥ" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch138" tvg-country="GR" group-title="Κύπρος",OMEGA ΚΥΠΡΟΥ
+https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8
