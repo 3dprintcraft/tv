@@ -1,4 +1,24 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="FailArmy" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x1" tvg-country="GR" group-title="Γέλιο-Γκάφες",FailArmy
+https://failarmy-international-gb.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Just for Laughs Gags (φάρσες)" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x2" tvg-country="GR" group-title="Γέλιο-Γκάφες",Just for Laughs Gags (φάρσες)
+https://dzmydakq7xf9n.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-name="Always Funny Videos" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x3" tvg-country="GR" group-title="Γέλιο-Γκάφες",Always Funny Videos
+https://d24l3uppudokci.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-name="AFV (αστεία βίντεο)" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x4" tvg-country="GR" group-title="Γέλιο-Γκάφες",AFV (αστεία βίντεο)
+https://d1o5yzickeowpa.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-name="The Pet Collective (αστεία ζώα)" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x5" tvg-country="GR" group-title="Γέλιο-Γκάφες",The Pet Collective (αστεία ζώα)
+https://the-pet-collective-international-gb.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Chaos on Cam" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x6" tvg-country="GR" group-title="Γέλιο-Γκάφες",Chaos on Cam
+https://amg26277-amg26277c7-samsung-gb-11285.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Mr Bean (με ηθοποιούς)" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x7" tvg-country="GR" group-title="Γέλιο-Γκάφες",Mr Bean (με ηθοποιούς)
+https://amg00627-amg00627c39-samsung-gb-5569.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Wipeout (πτώσεις)" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x8" tvg-country="GR" group-title="Γέλιο-Γκάφες",Wipeout (πτώσεις)
+https://d36nnn435goed2.cloudfront.net/WipeoutXtraPoweredbyBanijay_GB.m3u8
+#EXTINF:-1 tvg-name="Ninja Warrior" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x9" tvg-country="GR" group-title="Γέλιο-Γκάφες",Ninja Warrior
+https://amg00654-itv-amg00654c27-rakuten-uk-5295.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="LADbible" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x10" tvg-country="GR" group-title="Γέλιο-Γκάφες",LADbible
+https://5d436b93.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9MQURiaWJsZVRWX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-name="ΕΡΤ Kids (ελληνικά)" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="kids1" tvg-country="GR" group-title="Παιδικά",ΕΡΤ Kids (ελληνικά)
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.m3u8
 #EXTINF:-1 tvg-name="Kids TV Κύπρου (ελληνικά)" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="kids2" tvg-country="GR" group-title="Παιδικά",Kids TV Κύπρου (ελληνικά)
@@ -109,6 +129,30 @@ https://autentic-autentictravel-1-gb.samsung.wurl.tv/playlist.m3u8
 https://amg00861-terncloud-amg00861c10-samsung-gb-2298.playouts.now.amagi.tv/playlist/amg00861-terninternationalfast-intravelsamsunguk-samsunggb/playlist.m3u8
 #EXTINF:-1 tvg-name="History & Warfare Now" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch47" tvg-country="GR" group-title="Ιστορία-Ταξίδια",History & Warfare Now
 https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8
+#EXTINF:-1 tvg-name="Mark Rober TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x11" tvg-country="GR" group-title="Κατασκευές",Mark Rober TV
+https://d217xu4o9hejvm.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-name="This Old House Makers" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x12" tvg-country="GR" group-title="Κατασκευές",This Old House Makers
+https://d1v8bveimipl8w.cloudfront.net/This_Old_House_Makers.m3u8
+#EXTINF:-1 tvg-name="TED" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x13" tvg-country="GR" group-title="Κατασκευές",TED
+https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8
+#EXTINF:-1 tvg-name="Now 70s" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x14" tvg-country="GR" group-title="Μουσική ξένη",Now 70s
+https://amg01076-amg01076c1-samsung-gb-6682.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Now 80s" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x15" tvg-country="GR" group-title="Μουσική ξένη",Now 80s
+https://samsunguk-lightning-now80s-samsunguk-n908q.amagi.tv/playlist/samsunguk-lightning-now80s-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-name="Now 90s & 00s" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x16" tvg-country="GR" group-title="Μουσική ξένη",Now 90s & 00s
+https://amg01076-amg01076c19-samsung-gb-6683.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="NOW Rock" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x17" tvg-country="GR" group-title="Μουσική ξένη",NOW Rock
+https://lightning-now90s-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Vevo Pop" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x18" tvg-country="GR" group-title="Μουσική ξένη",Vevo Pop
+https://d2n3779oy6efpi.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-name="Vevo Hip Hop & R&B" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x19" tvg-country="GR" group-title="Μουσική ξένη",Vevo Hip Hop & R&B
+https://d7i20u8nlyf1b.cloudfront.net/VevoHipHopRB_GB.m3u8
+#EXTINF:-1 tvg-name="Fireplace Vibes (τζάκι)" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x20" tvg-country="GR" group-title="Χαλαρωτικά",Fireplace Vibes (τζάκι)
+https://d21izs34d0y5tl.cloudfront.net/Fireplace_4K_SONO20.m3u8
+#EXTINF:-1 tvg-name="Winter Vibes" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x21" tvg-country="GR" group-title="Χαλαρωτικά",Winter Vibes
+https://d11iakikomyd5e.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-name="Island Vibes" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="x22" tvg-country="GR" group-title="Χαλαρωτικά",Island Vibes
+https://d3fe47ml3w3qj1.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-name="ΕΡΤ1" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch48" tvg-country="GR" group-title="Πανελλαδικά",ΕΡΤ1
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT1/default/index.m3u8
 #EXTINF:-1 tvg-name="ΕΡΤ2 ΣΠΟΡ" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch49" tvg-country="GR" group-title="Πανελλαδικά",ΕΡΤ2 ΣΠΟΡ
