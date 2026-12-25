@@ -1,4 +1,20 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="ΕΡΤ Kids (ελληνικά)" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="kids1" tvg-country="GR" group-title="Παιδικά",ΕΡΤ Kids (ελληνικά)
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.m3u8
+#EXTINF:-1 tvg-name="Kids TV Κύπρου (ελληνικά)" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="kids2" tvg-country="GR" group-title="Παιδικά",Kids TV Κύπρου (ελληνικά)
+https://571561.gvideo.io/videos/571561_VaPO2RGjAsLiBe4M/master.m3u8
+#EXTINF:-1 tvg-name="Mr Bean κινούμενα" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="kids3" tvg-country="GR" group-title="Παιδικά",Mr Bean κινούμενα
+https://amg00627-amg00627c23-samsung-gb-3927.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Duck TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="kids4" tvg-country="GR" group-title="Παιδικά",Duck TV
+https://dz4jacps8l0pw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-h2eezuzejgrr2-ssai-prd/playlist.m3u8
+#EXTINF:-1 tvg-name="Στρουμφάκια" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="kids5" tvg-country="GR" group-title="Παιδικά",Στρουμφάκια
+https://d144py1prrd7ns.cloudfront.net/smrfe.m3u8
+#EXTINF:-1 tvg-name="Pocoyo" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="kids6" tvg-country="GR" group-title="Παιδικά",Pocoyo
+https://d16ecq77cfclte.cloudfront.net/Pocoyo_GB.m3u8
+#EXTINF:-1 tvg-name="Baby Shark" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="kids7" tvg-country="GR" group-title="Παιδικά",Baby Shark
+https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="LEGO Channel" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="kids8" tvg-country="GR" group-title="Παιδικά",LEGO Channel
+https://dltiqboxjw21d.cloudfront.net/index.m3u8
 #EXTINF:-1 tvg-name="Rally TV (WRC)" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch1" tvg-country="GR" group-title="Μηχανοκίνητα",Rally TV (WRC)
 https://di4fb7mbsq3nf.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-name="Red Bull TV" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch2" tvg-country="GR" group-title="Μηχανοκίνητα",Red Bull TV
@@ -129,8 +145,6 @@ https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports2/default/index.m3u8
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports3/default/index.m3u8
 #EXTINF:-1 tvg-name="ΕΡΤ SPORTS 4" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch65" tvg-country="GR" group-title="Ενημέρωση",ΕΡΤ SPORTS 4
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports4/default/index.m3u8
-#EXTINF:-1 tvg-name="ΕΡΤ KIDS" tvg-logo="https://raw.githubusercontent.com/3dprintcraft/tv/main/tv.png" tvg-id="ch66" tvg-country="GR" group-title="Ενημέρωση",ΕΡΤ KIDS
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.m3u8
 #EXTINF:-1 tvg-name="EURONEWS GREEK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Euronews_2016_logo.svg/500px-Euronews_2016_logo.svg.png" tvg-id="ch67" tvg-country="GR" group-title="Ενημέρωση",EURONEWS GREEK
 https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
 #EXTINF:-1 tvg-name="STAR INTERNATIONAL" tvg-logo="https://i.imgur.com/Hp0stVQ.png" tvg-id="ch68" tvg-country="GR" group-title="Ενημέρωση",STAR INTERNATIONAL
